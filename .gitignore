@@ -1,0 +1,41 @@
+# Archivos y carpetas estándar de Unity que NO deben subirse
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Archivos específicos de Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Archivos de caché
+sysinfo.txt
+*.DS_Store
+*.apk
+*.exe
+*.unitypackage
+
+# Carpetas específicas que no queremos subir
+/Kodland Practice.zip
+/lista-errores/  # Solo si contiene archivos temporales
+
+# EXCEPCIÓN: Archivos que SÍ queremos mantener
+!Assets/
+!ProjectSettings/
+!Packages/
+!Build/
