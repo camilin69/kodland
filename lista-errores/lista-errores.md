@@ -54,9 +54,9 @@ Esto indica que las referencias en el Inspector no están asignadas. Esto es com
 * Paso 4: Configurar el PlayerController
 En el PlayerController, necesitas asignar la capa Ground. En el Inspector del PlayerController, En el campo "Ground Layer", selecciona "Ground"
 
-6. PlayerController - Falta movimiento del personaje y control de cámara: No hay código para mover al jugador
+7. PlayerController - Falta movimiento del personaje y control de cámara: No hay código para mover al jugador
 
-7. Bullet - No se destruye al colisionar: Falta implementar la destrucción del proyectil y enemigo
+8. Bullet - No se destruye al colisionar: Falta implementar la destrucción del proyectil y enemigo
 
 Las balas pueden no tener Collider o Rigidbody, Los enemigos no tienen la etiqueta "Enemy",
 **Solución**: 
