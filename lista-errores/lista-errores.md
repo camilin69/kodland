@@ -8,6 +8,7 @@
 El error es porque en el script Bullet.cs el método se llama setDirection (con minúscula) pero en PlayerController.cs estamos llamando SetDirection (con mayúscula). C# es sensible a mayúsculas/minúsculas.
 
 **Solución:** Modificar la línea 84 del PlayerController. Antes `bulletScript.SetDirection(transform.forward);`, después bulletScript.setDirection(transform.forward);`
+
 3. Al ejecutar el programa en Unity, aparece el error:
 
 ```bash
